@@ -6,13 +6,15 @@ import json
 import os
 import subprocess
 import sys
+from pathlib import Path
 
 import pytest
 
 from duplex_avatar.metrics import RunMetrics
 from duplex_avatar.report import render_comparison, render_text_report, render_timeline_svg
 from duplex_avatar.scenario import load_scenario, play_scenario
-from tests.conftest import ROOT
+
+ROOT = Path(__file__).resolve().parents[1]
 
 _BARGE = ROOT / "scenarios" / "barge_in_mid_sentence.json"
 _NORMAL = ROOT / "scenarios" / "normal_speech.json"

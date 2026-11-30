@@ -8,12 +8,11 @@ version = "0.1.0"
 description = "Model-agnostic streaming runtime for full-duplex digital avatars, with epoch barge-in and offline evaluation."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "yanjiliang" }]
 keywords = ["avatar", "full-duplex", "barge-in", "streaming"]
 classifiers = [
   "Development Status :: 3 - Alpha",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
