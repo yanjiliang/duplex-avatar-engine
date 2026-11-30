@@ -1,0 +1,15 @@
+{
+  "name": "normal_speech",
+  "fps": 25,
+  "chunkMs": 20,
+  "avatar": "demo_portrait_01",
+  "timeline": [
+    { "atMs": 0, "event": "state", "value": "LISTENING" },
+    { "atMs": 800, "event": "agent_audio", "file": "reply_a.wav", "epoch": 1 },
+    { "atMs": 3000, "event": "agent_turn_end" }
+  ],
+  "assertions": {
+    "maxTtffMs": 250,
+    "maxDropRate": 0.02
+  }
+}

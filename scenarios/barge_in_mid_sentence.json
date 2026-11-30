@@ -1,0 +1,18 @@
+{
+  "name": "barge_in_mid_sentence",
+  "fps": 25,
+  "chunkMs": 20,
+  "avatar": "demo_portrait_01",
+  "timeline": [
+    { "atMs": 0, "event": "state", "value": "LISTENING" },
+    { "atMs": 1200, "event": "agent_audio", "file": "reply_a.wav", "epoch": 1 },
+    { "atMs": 2850, "event": "barge_in", "newEpoch": 2 },
+    { "atMs": 3200, "event": "state", "value": "LISTENING" },
+    { "atMs": 4500, "event": "agent_audio", "file": "reply_b.wav", "epoch": 3 }
+  ],
+  "assertions": {
+    "maxTtffMs": 250,
+    "maxInterruptSettleMs": 300,
+    "maxDropRate": 0.02
+  }
+}
